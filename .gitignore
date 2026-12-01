@@ -1,0 +1,9 @@
+/output/
+/logs/
+/state.json
+/state.json.corrupt-*
+/.pipeline.lock
+*.tmp
+*.part
+__pycache__/
+.venv/

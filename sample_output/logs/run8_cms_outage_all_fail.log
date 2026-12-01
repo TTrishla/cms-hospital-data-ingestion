@@ -1,0 +1,171 @@
+2026-12-01 11:47:57,415 INFO    MainThread   Step 1: fetching metadata from https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items
+2026-12-01 11:47:57,789 INFO    MainThread   Step 1: 239 datasets in catalog (239 valid, 0 malformed skipped)
+2026-12-01 11:47:57,790 INFO    MainThread   Step 2: 77 'Hospitals' datasets selected (last run: 77)
+2026-12-01 11:47:57,790 INFO    MainThread   Step 3: 48nr-hqxx  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,790 INFO    MainThread   Step 3: 4jcv-atw7  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: wue8-3vwe  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: tf3h-mrrs  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: axe7-s95e  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: x663-bwbj  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: tqkv-mgxq  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: muwa-iene  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: ynj2-r877  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: qqw3-t4ie  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: bs2r-24vh  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: y9us-9xdf  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: xrgf-x36b  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: 5gv4-jwyv  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: u625-zae7  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: vtqa-m4zn  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: dgck-syfz  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: 99ue-w85f  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: 84jm-wiui  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: 77hc-ibv8  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: yd3s-jyhd  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: k2ze-bqvw  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: yizn-abxn  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: s5pj-hua3  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: 6pfg-whmx  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,791 INFO    MainThread   Step 3: xubh-q36u  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: z8ax-x9j1  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: jfnd-nl7s  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: yq43-i98g  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: 5hk7-b79m  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: k653-4ka8  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: iy27-wz37  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: 9g7e-btyt  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: qatj-nmws  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: 9n3s-kdb3  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: pudb-wetr  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: su9h-3pvj  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: avtz-f2ge  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: dgmq-aat3  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: ypbt-wvdk  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: q9vs-r7wp  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: s5xg-sys6  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: dc76-gh7x  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: 4j6d-yzce  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: nrth-mfg3  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: rrqw-56er  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: 3n5g-6b7f  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: rs6n-9qwg  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: wkfw-kthe  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: di9i-zzrc  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: if5v-4x48  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: yv7e-xc69  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,792 INFO    MainThread   Step 3: isrn-hqyy  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: apyc-v239  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: 632h-zaca  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: cvcs-xecj  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: 4gkm-5ypv  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: 6qxe-iqz8  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: ptds-r8im  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: uyx4-5s7f  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: bzsr-4my4  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: nrdb-3fcy  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: anxg-51lp  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: by6q-6tc4  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: mxtu-43qs  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: qoeg-w7ck  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: qigt-w5cx  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: f4ga-b9gx  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: hbf-map    DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: 97xg-v3wv  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: d2k3-k3ac  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: 7peb-i4pi  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: zt3q-3e1z  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: zez1-ka2w  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: uk3n-au7a  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: 1su6-zfft  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: 4dyz-5kt1  DOWNLOAD  full refresh requested
+2026-12-01 11:47:57,793 INFO    MainThread   Step 3: 77 to download, 0 unchanged (skipped)
+2026-12-01 11:47:57,794 INFO    MainThread   Step 4: downloading 77 datasets with 5 workers
+2026-12-01 11:47:57,794 ERROR   worker_0     Step 4: 48nr-hqxx  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,795 ERROR   worker_1     Step 4: 4jcv-atw7  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,795 ERROR   worker_2     Step 4: wue8-3vwe  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,796 ERROR   worker_0     Step 4: tf3h-mrrs  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,796 ERROR   worker_4     Step 4: axe7-s95e  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,796 ERROR   worker_3     Step 4: x663-bwbj  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,796 ERROR   worker_1     Step 4: tqkv-mgxq  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,796 ERROR   worker_2     Step 4: muwa-iene  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,796 ERROR   worker_0     Step 4: ynj2-r877  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,797 ERROR   worker_4     Step 4: qqw3-t4ie  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,797 ERROR   worker_3     Step 4: bs2r-24vh  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,797 ERROR   worker_1     Step 4: y9us-9xdf  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,797 ERROR   worker_2     Step 4: xrgf-x36b  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,797 ERROR   worker_0     Step 4: 5gv4-jwyv  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,797 INFO    MainThread   Step 4: progress 10/77
+2026-12-01 11:47:57,797 ERROR   worker_4     Step 4: u625-zae7  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,797 ERROR   worker_3     Step 4: vtqa-m4zn  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,797 ERROR   worker_1     Step 4: dgck-syfz  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,798 ERROR   worker_2     Step 4: 99ue-w85f  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,798 ERROR   worker_0     Step 4: 84jm-wiui  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,798 ERROR   worker_4     Step 4: 77hc-ibv8  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,798 ERROR   worker_3     Step 4: yd3s-jyhd  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,798 ERROR   worker_1     Step 4: k2ze-bqvw  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,798 ERROR   worker_2     Step 4: yizn-abxn  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,798 ERROR   worker_0     Step 4: s5pj-hua3  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,798 INFO    MainThread   Step 4: progress 20/77
+2026-12-01 11:47:57,798 ERROR   worker_4     Step 4: 6pfg-whmx  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,798 ERROR   worker_3     Step 4: xubh-q36u  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,799 ERROR   worker_1     Step 4: z8ax-x9j1  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,799 ERROR   worker_2     Step 4: jfnd-nl7s  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,799 ERROR   worker_0     Step 4: yq43-i98g  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,799 ERROR   worker_4     Step 4: 5hk7-b79m  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,799 ERROR   worker_1     Step 4: iy27-wz37  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,799 ERROR   worker_2     Step 4: 9g7e-btyt  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,799 ERROR   worker_3     Step 4: k653-4ka8  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,799 ERROR   worker_0     Step 4: qatj-nmws  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,799 INFO    MainThread   Step 4: progress 30/77
+2026-12-01 11:47:57,799 ERROR   worker_4     Step 4: 9n3s-kdb3  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,799 ERROR   worker_1     Step 4: pudb-wetr  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,799 ERROR   worker_2     Step 4: su9h-3pvj  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,800 ERROR   worker_0     Step 4: dgmq-aat3  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,800 ERROR   worker_3     Step 4: avtz-f2ge  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,800 ERROR   worker_4     Step 4: ypbt-wvdk  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,800 ERROR   worker_2     Step 4: s5xg-sys6  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,800 ERROR   worker_1     Step 4: q9vs-r7wp  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,800 ERROR   worker_0     Step 4: dc76-gh7x  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,800 ERROR   worker_3     Step 4: 4j6d-yzce  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,800 INFO    MainThread   Step 4: progress 40/77
+2026-12-01 11:47:57,800 ERROR   worker_4     Step 4: nrth-mfg3  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,800 ERROR   worker_2     Step 4: rrqw-56er  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,800 ERROR   worker_0     Step 4: rs6n-9qwg  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,800 ERROR   worker_1     Step 4: 3n5g-6b7f  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,801 ERROR   worker_3     Step 4: wkfw-kthe  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,801 ERROR   worker_4     Step 4: di9i-zzrc  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,801 ERROR   worker_2     Step 4: if5v-4x48  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,801 ERROR   worker_0     Step 4: yv7e-xc69  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,802 ERROR   worker_1     Step 4: isrn-hqyy  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,802 ERROR   worker_3     Step 4: apyc-v239  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,802 INFO    MainThread   Step 4: progress 50/77
+2026-12-01 11:47:57,802 ERROR   worker_4     Step 4: 632h-zaca  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,802 ERROR   worker_2     Step 4: cvcs-xecj  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,802 ERROR   worker_1     Step 4: 6qxe-iqz8  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,802 ERROR   worker_0     Step 4: 4gkm-5ypv  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,803 ERROR   worker_4     Step 4: uyx4-5s7f  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,803 ERROR   worker_2     Step 4: bzsr-4my4  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,803 ERROR   worker_1     Step 4: nrdb-3fcy  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,803 ERROR   worker_3     Step 4: ptds-r8im  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,803 ERROR   worker_0     Step 4: anxg-51lp  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,803 ERROR   worker_4     Step 4: by6q-6tc4  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,804 ERROR   worker_1     Step 4: qoeg-w7ck  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,804 ERROR   worker_2     Step 4: mxtu-43qs  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,804 INFO    MainThread   Step 4: progress 60/77
+2026-12-01 11:47:57,804 ERROR   worker_3     Step 4: qigt-w5cx  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,804 ERROR   worker_0     Step 4: f4ga-b9gx  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,804 ERROR   worker_4     Step 4: hbf-map    FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,804 ERROR   worker_2     Step 4: d2k3-k3ac  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,804 ERROR   worker_1     Step 4: 97xg-v3wv  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,804 ERROR   worker_0     Step 4: zt3q-3e1z  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,804 ERROR   worker_3     Step 4: 7peb-i4pi  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,805 ERROR   worker_2     Step 4: uk3n-au7a  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,805 ERROR   worker_4     Step 4: zez1-ka2w  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,805 ERROR   worker_0     Step 4: 4dyz-5kt1  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,805 ERROR   worker_1     Step 4: 1su6-zfft  FAILED: ConnectionError: simulated CMS outage
+2026-12-01 11:47:57,805 INFO    MainThread   Step 4: progress 70/77
+2026-12-01 11:47:57,805 INFO    MainThread   Step 4: progress 77/77
+2026-12-01 11:47:57,807 INFO    MainThread   Step 5: state saved (77 datasets tracked)
+2026-12-01 11:47:57,807 ERROR   MainThread   RUN FAILED: all 77 downloads failed: systemic problem (network, CMS outage or code bug)
+2026-12-01 11:47:57,807 WARNING MainThread   ALERT (email not configured, set SMTP_HOST/ALERT_TO): [CMS pipeline] Run failed | all 77 downloads failed: systemic problem (network, CMS outage or code bug)
+2026-12-01 11:47:57,809 INFO    MainThread   SUMMARY run_id=2026-12-01T19:47:57Z status=failed found=77 downloaded=0 skipped=0 failed=77 duration=0.4s

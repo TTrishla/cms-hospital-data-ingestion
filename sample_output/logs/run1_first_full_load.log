@@ -1,0 +1,170 @@
+2026-12-01 11:47:45,263 INFO    MainThread   No state file found: first run, full load
+2026-12-01 11:47:45,263 INFO    MainThread   Step 1: fetching metadata from https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items
+2026-12-01 11:47:45,659 INFO    MainThread   Step 1: 239 datasets in catalog (239 valid, 0 malformed skipped)
+2026-12-01 11:47:45,660 INFO    MainThread   Step 2: 77 'Hospitals' datasets selected (last run: n/a)
+2026-12-01 11:47:45,660 INFO    MainThread   Step 3: 48nr-hqxx  DOWNLOAD  new dataset
+2026-12-01 11:47:45,660 INFO    MainThread   Step 3: 4jcv-atw7  DOWNLOAD  new dataset
+2026-12-01 11:47:45,660 INFO    MainThread   Step 3: wue8-3vwe  DOWNLOAD  new dataset
+2026-12-01 11:47:45,660 INFO    MainThread   Step 3: tf3h-mrrs  DOWNLOAD  new dataset
+2026-12-01 11:47:45,660 INFO    MainThread   Step 3: axe7-s95e  DOWNLOAD  new dataset
+2026-12-01 11:47:45,660 INFO    MainThread   Step 3: x663-bwbj  DOWNLOAD  new dataset
+2026-12-01 11:47:45,660 INFO    MainThread   Step 3: tqkv-mgxq  DOWNLOAD  new dataset
+2026-12-01 11:47:45,660 INFO    MainThread   Step 3: muwa-iene  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: ynj2-r877  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: qqw3-t4ie  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: bs2r-24vh  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: y9us-9xdf  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: xrgf-x36b  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: 5gv4-jwyv  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: u625-zae7  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: vtqa-m4zn  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: dgck-syfz  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: 99ue-w85f  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: 84jm-wiui  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: 77hc-ibv8  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: yd3s-jyhd  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: k2ze-bqvw  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: yizn-abxn  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: s5pj-hua3  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: 6pfg-whmx  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: xubh-q36u  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: z8ax-x9j1  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: jfnd-nl7s  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: yq43-i98g  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: 5hk7-b79m  DOWNLOAD  new dataset
+2026-12-01 11:47:45,661 INFO    MainThread   Step 3: k653-4ka8  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: iy27-wz37  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: 9g7e-btyt  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: qatj-nmws  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: 9n3s-kdb3  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: pudb-wetr  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: su9h-3pvj  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: avtz-f2ge  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: dgmq-aat3  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: ypbt-wvdk  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: q9vs-r7wp  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: s5xg-sys6  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: dc76-gh7x  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: 4j6d-yzce  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: nrth-mfg3  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: rrqw-56er  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: 3n5g-6b7f  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: rs6n-9qwg  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: wkfw-kthe  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: di9i-zzrc  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: if5v-4x48  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: yv7e-xc69  DOWNLOAD  new dataset
+2026-12-01 11:47:45,662 INFO    MainThread   Step 3: isrn-hqyy  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: apyc-v239  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: 632h-zaca  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: cvcs-xecj  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: 4gkm-5ypv  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: 6qxe-iqz8  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: ptds-r8im  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: uyx4-5s7f  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: bzsr-4my4  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: nrdb-3fcy  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: anxg-51lp  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: by6q-6tc4  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: mxtu-43qs  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: qoeg-w7ck  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: qigt-w5cx  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: f4ga-b9gx  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: hbf-map    DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: 97xg-v3wv  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: d2k3-k3ac  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: 7peb-i4pi  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: zt3q-3e1z  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: zez1-ka2w  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: uk3n-au7a  DOWNLOAD  new dataset
+2026-12-01 11:47:45,663 INFO    MainThread   Step 3: 1su6-zfft  DOWNLOAD  new dataset
+2026-12-01 11:47:45,664 INFO    MainThread   Step 3: 4dyz-5kt1  DOWNLOAD  new dataset
+2026-12-01 11:47:45,664 INFO    MainThread   Step 3: 77 to download, 0 unchanged (skipped)
+2026-12-01 11:47:45,664 INFO    MainThread   Step 4: downloading 77 datasets with 5 workers
+2026-12-01 11:47:45,946 INFO    worker_2     Step 4: wue8-3vwe  OK      0.0 MB   37 cols    0.3s  (new dataset)
+2026-12-01 11:47:45,947 INFO    worker_3     Step 4: tf3h-mrrs  OK      0.0 MB    7 cols    0.3s  (new dataset)
+2026-12-01 11:47:46,002 INFO    worker_4     Step 4: axe7-s95e  OK      0.0 MB   34 cols    0.3s  (new dataset)
+2026-12-01 11:47:46,025 INFO    worker_3     Step 4: tqkv-mgxq  OK      0.1 MB   18 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,025 INFO    worker_2     Step 4: x663-bwbj  OK      0.2 MB    8 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,170 INFO    worker_2     Step 4: qqw3-t4ie  OK      0.0 MB   10 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,199 INFO    worker_1     Step 4: 4jcv-atw7  OK      1.5 MB   47 cols    0.5s  (new dataset)
+2026-12-01 11:47:46,255 INFO    worker_2     Step 4: bs2r-24vh  OK      0.1 MB   10 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,339 INFO    worker_2     Step 4: xrgf-x36b  OK      0.0 MB    2 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,345 INFO    worker_1     Step 4: y9us-9xdf  OK      0.0 MB    2 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,346 INFO    MainThread   Step 4: progress 10/77
+2026-12-01 11:47:46,395 INFO    worker_0     Step 4: 48nr-hqxx  OK     59.7 MB   20 cols    0.7s  (new dataset)
+2026-12-01 11:47:46,397 INFO    worker_4     Step 4: muwa-iene  OK      8.9 MB   13 cols    0.4s  (new dataset)
+2026-12-01 11:47:46,417 INFO    worker_2     Step 4: 5gv4-jwyv  OK      0.0 MB    2 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,423 INFO    worker_1     Step 4: u625-zae7  OK      0.0 MB    2 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,451 INFO    worker_3     Step 4: ynj2-r877  OK     22.7 MB   18 cols    0.4s  (new dataset)
+2026-12-01 11:47:46,483 INFO    worker_0     Step 4: vtqa-m4zn  OK      0.0 MB    2 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,494 INFO    worker_2     Step 4: 99ue-w85f  OK      0.0 MB    7 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,508 INFO    worker_1     Step 4: 84jm-wiui  OK      1.0 MB    8 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,573 INFO    worker_2     Step 4: k2ze-bqvw  OK      0.1 MB    7 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,613 INFO    worker_3     Step 4: 77hc-ibv8  OK     38.5 MB   15 cols    0.2s  (new dataset)
+2026-12-01 11:47:46,613 INFO    MainThread   Step 4: progress 20/77
+2026-12-01 11:47:46,615 INFO    worker_0     Step 4: yd3s-jyhd  OK      0.0 MB    6 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,648 INFO    worker_2     Step 4: s5pj-hua3  OK      0.0 MB    7 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,689 INFO    worker_3     Step 4: 6pfg-whmx  OK      0.2 MB    8 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,723 INFO    worker_0     Step 4: xubh-q36u  OK      1.5 MB   38 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,725 INFO    worker_2     Step 4: z8ax-x9j1  OK      0.0 MB   18 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,766 INFO    worker_1     Step 4: yizn-abxn  OK     30.5 MB   20 cols    0.3s  (new dataset)
+2026-12-01 11:47:46,767 INFO    worker_3     Step 4: jfnd-nl7s  OK      0.0 MB    9 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,820 INFO    worker_0     Step 4: yq43-i98g  OK      0.6 MB   36 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,825 INFO    worker_2     Step 4: 5hk7-b79m  OK      0.1 MB    6 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,845 INFO    worker_3     Step 4: iy27-wz37  OK      0.4 MB   22 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,845 INFO    MainThread   Step 4: progress 30/77
+2026-12-01 11:47:46,908 INFO    worker_0     Step 4: 9g7e-btyt  OK      0.0 MB    6 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,939 INFO    worker_3     Step 4: 9n3s-kdb3  OK      2.1 MB   12 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,944 INFO    worker_1     Step 4: k653-4ka8  OK      0.1 MB   14 cols    0.2s  (new dataset)
+2026-12-01 11:47:46,946 INFO    worker_2     Step 4: qatj-nmws  OK      1.0 MB    7 cols    0.1s  (new dataset)
+2026-12-01 11:47:46,998 INFO    worker_0     Step 4: pudb-wetr  OK      1.3 MB   50 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,016 INFO    worker_3     Step 4: su9h-3pvj  OK      0.4 MB   15 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,033 INFO    worker_4     Step 4: dgck-syfz  OK    173.2 MB   22 cols    0.6s  (new dataset)
+2026-12-01 11:47:47,041 INFO    worker_1     Step 4: avtz-f2ge  OK      1.5 MB   74 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,076 INFO    worker_0     Step 4: ypbt-wvdk  OK      0.6 MB   17 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,092 INFO    worker_3     Step 4: q9vs-r7wp  OK      1.7 MB   78 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,093 INFO    MainThread   Step 4: progress 40/77
+2026-12-01 11:47:47,122 INFO    worker_4     Step 4: s5xg-sys6  OK      0.0 MB   56 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,127 INFO    worker_1     Step 4: dc76-gh7x  OK      0.0 MB   44 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,151 INFO    worker_0     Step 4: 4j6d-yzce  OK      0.0 MB    6 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,185 INFO    worker_2     Step 4: dgmq-aat3  OK      1.4 MB   58 cols    0.2s  (new dataset)
+2026-12-01 11:47:47,187 INFO    worker_3     Step 4: nrth-mfg3  OK      9.8 MB   13 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,262 INFO    worker_3     Step 4: di9i-zzrc  OK      0.0 MB    6 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,273 INFO    worker_1     Step 4: 3n5g-6b7f  OK      0.0 MB    8 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,277 INFO    worker_0     Step 4: rs6n-9qwg  OK      0.0 MB    7 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,285 INFO    worker_4     Step 4: rrqw-56er  OK      1.0 MB   14 cols    0.2s  (new dataset)
+2026-12-01 11:47:47,309 INFO    worker_2     Step 4: wkfw-kthe  OK      1.6 MB   14 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,309 INFO    MainThread   Step 4: progress 50/77
+2026-12-01 11:47:47,338 INFO    worker_3     Step 4: if5v-4x48  OK      0.0 MB    7 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,406 INFO    worker_4     Step 4: apyc-v239  OK      0.5 MB    8 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,411 INFO    worker_3     Step 4: cvcs-xecj  OK      0.0 MB   14 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,432 INFO    worker_0     Step 4: isrn-hqyy  OK      0.0 MB    8 cols    0.2s  (new dataset)
+2026-12-01 11:47:47,484 INFO    worker_3     Step 4: 6qxe-iqz8  OK      0.2 MB   16 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,486 INFO    worker_4     Step 4: 4gkm-5ypv  OK      0.2 MB   14 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,494 INFO    worker_1     Step 4: yv7e-xc69  OK     39.1 MB   16 cols    0.2s  (new dataset)
+2026-12-01 11:47:47,516 INFO    worker_0     Step 4: ptds-r8im  OK      0.5 MB   17 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,537 INFO    worker_2     Step 4: 632h-zaca  OK     18.8 MB   20 cols    0.2s  (new dataset)
+2026-12-01 11:47:47,562 INFO    worker_3     Step 4: uyx4-5s7f  OK      0.0 MB   13 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,563 INFO    MainThread   Step 4: progress 60/77
+2026-12-01 11:47:47,574 INFO    worker_4     Step 4: bzsr-4my4  OK      0.2 MB    4 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,585 INFO    worker_1     Step 4: nrdb-3fcy  OK      3.9 MB   16 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,592 INFO    worker_0     Step 4: anxg-51lp  OK      0.0 MB    6 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,612 INFO    worker_2     Step 4: by6q-6tc4  OK      0.1 MB    7 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,642 INFO    worker_3     Step 4: mxtu-43qs  OK      1.3 MB   15 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,667 INFO    worker_4     Step 4: qoeg-w7ck  OK      0.0 MB   15 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,673 INFO    worker_1     Step 4: qigt-w5cx  OK      0.0 MB    5 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,682 INFO    worker_0     Step 4: f4ga-b9gx  OK      0.6 MB   12 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,694 INFO    worker_2     Step 4: hbf-map    OK      0.2 MB    7 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,718 INFO    worker_3     Step 4: 97xg-v3wv  OK      0.1 MB   16 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,718 INFO    MainThread   Step 4: progress 70/77
+2026-12-01 11:47:47,769 INFO    worker_4     Step 4: d2k3-k3ac  OK      0.0 MB    8 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,770 INFO    worker_1     Step 4: 7peb-i4pi  OK      0.0 MB   14 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,774 INFO    worker_0     Step 4: zt3q-3e1z  OK      0.0 MB    6 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,774 INFO    worker_2     Step 4: zez1-ka2w  OK      0.0 MB   18 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,793 INFO    worker_3     Step 4: uk3n-au7a  OK      0.0 MB   10 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,859 INFO    worker_4     Step 4: 1su6-zfft  OK      0.0 MB   15 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,863 INFO    worker_1     Step 4: 4dyz-5kt1  OK      0.0 MB    5 cols    0.1s  (new dataset)
+2026-12-01 11:47:47,863 INFO    MainThread   Step 4: progress 77/77
+2026-12-01 11:47:47,867 INFO    MainThread   Step 5: state saved (77 datasets tracked)
+2026-12-01 11:47:47,869 INFO    MainThread   SUMMARY run_id=2026-12-01T19:47:45Z status=success found=77 downloaded=77 skipped=0 failed=0 duration=2.6s

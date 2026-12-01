@@ -1,0 +1,10 @@
+2026-12-01 11:47:56,121 INFO    MainThread   Step 1: fetching metadata from https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items
+2026-12-01 11:47:56,512 INFO    MainThread   Step 1: 239 datasets in catalog (239 valid, 0 malformed skipped)
+2026-12-01 11:47:56,513 INFO    MainThread   Step 2: 77 'Hospitals' datasets selected (last run: 77)
+2026-12-01 11:47:56,514 INFO    MainThread   Step 3: uk3n-au7a  DOWNLOAD  retry (last attempt failed, fail_count=3)
+2026-12-01 11:47:56,514 INFO    MainThread   Step 3: 1 to download, 76 unchanged (skipped)
+2026-12-01 11:47:56,514 INFO    MainThread   Step 4: downloading 1 datasets with 5 workers
+2026-12-01 11:47:56,793 INFO    worker_0     Step 4: uk3n-au7a  OK      0.0 MB   10 cols    0.3s  (retry (last attempt failed, fail_count=3))
+2026-12-01 11:47:56,793 INFO    MainThread   Step 4: progress 1/1
+2026-12-01 11:47:56,796 INFO    MainThread   Step 5: state saved (77 datasets tracked)
+2026-12-01 11:47:56,798 INFO    MainThread   SUMMARY run_id=2026-12-01T19:47:56Z status=success found=77 downloaded=1 skipped=76 failed=0 duration=0.7s

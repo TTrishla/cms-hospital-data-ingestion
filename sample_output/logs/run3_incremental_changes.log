@@ -1,0 +1,14 @@
+2026-12-01 11:47:48,420 INFO    MainThread   Step 1: fetching metadata from https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items
+2026-12-01 11:47:48,800 INFO    MainThread   Step 1: 239 datasets in catalog (239 valid, 0 malformed skipped)
+2026-12-01 11:47:48,801 INFO    MainThread   Step 2: 77 'Hospitals' datasets selected (last run: 77)
+2026-12-01 11:47:48,801 INFO    MainThread   Step 3: 48nr-hqxx  DOWNLOAD  downloadURL changed (file re-published)
+2026-12-01 11:47:48,802 INFO    MainThread   Step 3: 632h-zaca  DOWNLOAD  modified changed 2026-07-01 -> 2026-10-20
+2026-12-01 11:47:48,802 INFO    MainThread   Step 3: 1su6-zfft  DOWNLOAD  output file missing on disk
+2026-12-01 11:47:48,803 INFO    MainThread   Step 3: 3 to download, 74 unchanged (skipped)
+2026-12-01 11:47:48,803 INFO    MainThread   Step 4: downloading 3 datasets with 5 workers
+2026-12-01 11:47:49,094 INFO    worker_2     Step 4: 1su6-zfft  OK      0.0 MB   15 cols    0.3s  (output file missing on disk)
+2026-12-01 11:47:49,440 INFO    worker_1     Step 4: 632h-zaca  OK     18.8 MB   20 cols    0.6s  (modified changed 2026-07-01 -> 2026-10-20)
+2026-12-01 11:47:49,550 INFO    worker_0     Step 4: 48nr-hqxx  OK     59.7 MB   20 cols    0.7s  (downloadURL changed (file re-published))
+2026-12-01 11:47:49,552 INFO    MainThread   Step 4: progress 3/3
+2026-12-01 11:47:49,554 INFO    MainThread   Step 5: state saved (77 datasets tracked)
+2026-12-01 11:47:49,555 INFO    MainThread   SUMMARY run_id=2026-12-01T19:47:48Z status=success found=77 downloaded=3 skipped=74 failed=0 duration=1.1s

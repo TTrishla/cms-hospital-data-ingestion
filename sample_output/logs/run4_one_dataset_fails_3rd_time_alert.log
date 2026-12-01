@@ -1,0 +1,13 @@
+2026-12-01 11:47:49,637 INFO    MainThread   Step 1: fetching metadata from https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items
+2026-12-01 11:47:50,013 INFO    MainThread   Step 1: 239 datasets in catalog (239 valid, 0 malformed skipped)
+2026-12-01 11:47:50,015 INFO    MainThread   Step 2: 77 'Hospitals' datasets selected (last run: 77)
+2026-12-01 11:47:50,016 INFO    MainThread   Step 3: uk3n-au7a  DOWNLOAD  retry (last attempt failed, fail_count=2)
+2026-12-01 11:47:50,016 INFO    MainThread   Step 3: 1 to download, 76 unchanged (skipped)
+2026-12-01 11:47:50,016 INFO    MainThread   Step 4: downloading 1 datasets with 5 workers
+2026-12-01 11:47:50,017 WARNING worker_0     Step 4: uk3n-au7a  attempt 1/3 failed (ConnectionError: simulated network failure); retrying in 2s
+2026-12-01 11:47:52,018 WARNING worker_0     Step 4: uk3n-au7a  attempt 2/3 failed (ConnectionError: simulated network failure); retrying in 4s
+2026-12-01 11:47:56,023 ERROR   worker_0     Step 4: uk3n-au7a  FAILED: ConnectionError: simulated network failure
+2026-12-01 11:47:56,024 INFO    MainThread   Step 4: progress 1/1
+2026-12-01 11:47:56,028 INFO    MainThread   Step 5: state saved (77 datasets tracked)
+2026-12-01 11:47:56,028 WARNING MainThread   ALERT (email not configured, set SMTP_HOST/ALERT_TO): [CMS pipeline] 1 dataset(s) failing repeatedly | uk3n-au7a: failed 3 runs in a row, last error: ConnectionError: simulated network failure
+2026-12-01 11:47:56,030 INFO    MainThread   SUMMARY run_id=2026-12-01T19:47:49Z status=partial found=77 downloaded=0 skipped=76 failed=1 duration=6.4s
