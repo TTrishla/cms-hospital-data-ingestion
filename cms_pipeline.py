@@ -43,7 +43,9 @@ STALE_AFTER = timedelta(hours=48)   # email if no successful run for this long
 STALE_LOCK_AFTER = timedelta(hours=6)
 SYSTEMIC_MIN = 3            # all downloads failing is fatal only if at least this many were tried
 
-BASE_DIR = Path(__file__).resolve().parent
+# On AWS, WORK_DIR points at /tmp (the only writable folder in Lambda and Glue).
+BASE_DIR = Path(os.environ.get("WORK_DIR") or Path(__file__).resolve().parent)
+ON_AWS = bool(os.environ.get("BRONZE_BUCKET"))   # set by Terraform on the Lambda
 LOG_DIR = BASE_DIR / "logs"
 OUTPUT_DIR = BASE_DIR / "output"
 STATE_FILE = BASE_DIR / "state.json"
@@ -213,7 +215,8 @@ def download_reason(item: Dict[str, Any], prev: Optional[Dict[str, Any]],
         return f"modified changed {prev.get('modified')} -> {item['modified']}"
     if prev.get("download_url") != _download_url(item):
         return "downloadURL changed (file re-published)"
-    if not output_path(item["identifier"]).exists():
+    # On AWS /tmp starts empty every run; the bronze copy in S3 is the record.
+    if not ON_AWS and not output_path(item["identifier"]).exists():
         return "output file missing on disk"
     return None
 
@@ -473,6 +476,15 @@ def send_alert(subject: str, body: str) -> None:
     """Email an alert via SMTP (env vars). Without SMTP config, log it instead.
     Alerting must never crash the pipeline, so all errors are caught."""
     subject = f"[CMS pipeline] {subject}"
+    topic = os.environ.get("ALERT_TOPIC_ARN")
+    if topic:                                   # on AWS: SNS emails the subscribers
+        try:
+            import boto3
+            boto3.client("sns").publish(TopicArn=topic, Subject=subject[:100], Message=body)
+            log.info("Alert published to SNS: %s", subject)
+        except Exception as exc:                # alerting must never crash the run
+            log.error("Could not publish alert to SNS (%s): %s", exc, subject)
+        return
     host, to = os.environ.get("SMTP_HOST"), os.environ.get("ALERT_TO")
     if not (host and to):
         log.warning("ALERT (email not configured, set SMTP_HOST/ALERT_TO): %s | %s",

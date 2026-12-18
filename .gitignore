@@ -7,3 +7,9 @@
 *.part
 __pycache__/
 .venv/
+build/
+infra/.terraform/
+infra/*.tfstate*
+infra/terraform.tfvars
+infra/tf.plan
+out.json
